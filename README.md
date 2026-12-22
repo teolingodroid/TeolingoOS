@@ -1,4 +1,9 @@
 TeolingoOS
+<p align="center">
+  <img src="assets/file_00000000467c82468e2c84f9af0d01b8.png"
+       width="250"
+       alt="TeolingoOS Logo">
+</p>
 
 <p align="center">
   <strong>A new Android experience for Raspberry Pi 5.</strong>
